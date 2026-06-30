@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App backgrounds — FOSS United day mode -->
+    <color name="bg_primary">#F5F5F5</color>    <!-- page / window -->
+    <color name="bg_secondary">#FFFFFF</color>   <!-- cards -->
+    <color name="bg_tertiary">#EBEBEB</color>
+    <color name="bg_surface">#EEEEEE</color>
+    <color name="bg_input">#F9F9F9</color>       <!-- inputs, slightly lifted -->
+
+    <!-- Borders -->
+    <color name="border_subtle">#EBEBEB</color>
+    <color name="border_card">#E2E2E2</color>
+    <color name="border_strong">#CCCCCC</color>
+    <color name="border_nav">#EBEBEB</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0D0D0D</color>
+    <color name="text_secondary">#333333</color>
+    <color name="text_muted">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_placeholder">#BBBBBB</color>
+
+    <!-- Accent — FOSS United green -->
+    <color name="accent">#08B74F</color>
+    <color name="accent_light">#0DCF5A</color>
+    <color name="accent_dim">#E8F7EE</color>
+    <color name="accent_glow">#06994A</color>
+
+    <!-- Mood colors — saturated for light backgrounds -->
+    <color name="mood_joyful">#9333EA</color>
+    <color name="mood_joyful_bg">#F5EEFF</color>
+    <color name="mood_good">#08B74F</color>
+    <color name="mood_good_bg">#E8F7EE</color>
+    <color name="mood_okay">#D97706</color>
+    <color name="mood_okay_bg">#FEF3C7</color>
+    <color name="mood_calm">#2563EB</color>
+    <color name="mood_calm_bg">#EFF6FF</color>
+    <color name="mood_low">#DC2626</color>
+    <color name="mood_low_bg">#FEF2F2</color>
+
+    <!-- Waveform -->
+    <color name="wave_inactive">#E0E0E0</color>
+    <color name="wave_active">#08B74F</color>
+    <color name="wave_bright">#0DCF5A</color>
+    <color name="wave_saved">#CCCCCC</color>
+
+    <!-- Misc -->
+    <color name="divider">#EBEBEB</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Tag colors — light mode -->
+    <color name="tag_work_bg">#EFF6FF</color>
+    <color name="tag_work_text">#2563EB</color>
+    <color name="tag_sleep_bg">#F5EEFF</color>
+    <color name="tag_sleep_text">#9333EA</color>
+    <color name="tag_exercise_bg">#E8F7EE</color>
+    <color name="tag_exercise_text">#059669</color>
+</resources>

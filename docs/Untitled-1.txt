@@ -1,0 +1,371 @@
+2026-05-14 23:19:45.066 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 0
+2026-05-14 23:19:45.067 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:45.154 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 1
+2026-05-14 23:19:45.155 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:45.504 23217-25621 GemmaEngine             com.example.nightjournal             D  Initializing engine…
+2026-05-14 23:19:45.508 23217-25621 le.nightjourna          com.example.nightjournal             E  No implementation found for void com.google.ai.edge.litertlm.NativeLibraryLoader.nativeCheckLoaded() (tried Java_com_google_ai_edge_litertlm_NativeLibraryLoader_nativeCheckLoaded and Java_com_google_ai_edge_litertlm_NativeLibraryLoader_nativeCheckLoaded__) - is the library loaded, e.g. System.loadLibrary?
+2026-05-14 23:19:45.580 23217-25621 nativeloader            com.example.nightjournal             D  Load /data/app/~~mUEOm7n51f4kk4TxRYWN-A==/com.example.nightjournal-ZS_oS2VmVJoJj2_pdEycFQ==/lib/arm64/liblitertlm_jni.so using class loader ns clns-4 (caller=/data/app/~~mUEOm7n51f4kk4TxRYWN-A==/com.example.nightjournal-ZS_oS2VmVJoJj2_pdEycFQ==/base.apk): ok
+2026-05-14 23:19:45.588 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.586786   25621 litert_lm_loader.cc:173] LitertLmLoader::Initialize
+2026-05-14 23:19:45.590 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.589964   25621 litert_lm_loader.cc:196] mmap_status is ok
+2026-05-14 23:19:45.591 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.591818   25621 litert_lm_loader.cc:201] status: OK
+2026-05-14 23:19:45.592 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.592023   25621 litert_lm_loader.cc:202] major_version: 1
+2026-05-14 23:19:45.592 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.592920   25621 litert_lm_loader.cc:203] minor_version: 5
+2026-05-14 23:19:45.593 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.593049   25621 litert_lm_loader.cc:204] patch_version: 0
+2026-05-14 23:19:45.594 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.594404   25621 litert_lm_loader.cc:225] section_index: 0
+2026-05-14 23:19:45.594 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.594636   25621 litert_lm_loader.cc:226] section_data_type: LlmMetadataProto
+2026-05-14 23:19:45.594 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.594781   25621 litert_lm_loader.cc:228] section_begin_offset: 16384
+2026-05-14 23:19:45.594 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.594916   25621 litert_lm_loader.cc:229] section_end_offset: 28576
+2026-05-14 23:19:45.595 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.595007   25621 litert_lm_loader.cc:225] section_index: 1
+2026-05-14 23:19:45.595 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.595080   25621 litert_lm_loader.cc:226] section_data_type: SP_Tokenizer
+2026-05-14 23:19:45.595 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.595142   25621 litert_lm_loader.cc:228] section_begin_offset: 32768
+2026-05-14 23:19:45.595 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.595206   25621 litert_lm_loader.cc:229] section_end_offset: 4721781
+2026-05-14 23:19:45.596 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.596686   25621 litert_lm_loader.cc:90] model_type: tf_lite_embedder
+2026-05-14 23:19:45.596 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.596881   25621 litert_lm_loader.cc:225] section_index: 2
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.596990   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597052   25621 litert_lm_loader.cc:228] section_begin_offset: 4734976
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597113   25621 litert_lm_loader.cc:229] section_end_offset: 108546696
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597176   25621 litert_lm_loader.cc:90] model_type: tf_lite_per_layer_embedder
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597240   25621 litert_lm_loader.cc:225] section_index: 3
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597299   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597354   25621 litert_lm_loader.cc:228] section_begin_offset: 108560384
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597407   25621 litert_lm_loader.cc:229] section_end_offset: 1393078776
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597467   25621 litert_lm_loader.cc:90] model_type: tf_lite_audio_encoder_hw
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597526   25621 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597644   25621 litert_lm_loader.cc:225] section_index: 4
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597737   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597796   25621 litert_lm_loader.cc:228] section_begin_offset: 1393082368
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597861   25621 litert_lm_loader.cc:229] section_end_offset: 1487134648
+2026-05-14 23:19:45.597 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597925   25621 litert_lm_loader.cc:90] model_type: tf_lite_audio_adapter
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.597986   25621 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598042   25621 litert_lm_loader.cc:225] section_index: 5
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598102   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598154   25621 litert_lm_loader.cc:228] section_begin_offset: 1487142912
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598207   25621 litert_lm_loader.cc:229] section_end_offset: 1496584156
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598263   25621 litert_lm_loader.cc:90] model_type: tf_lite_end_of_audio
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598777   25621 litert_lm_loader.cc:225] section_index: 6
+2026-05-14 23:19:45.598 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.598938   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599042   25621 litert_lm_loader.cc:228] section_begin_offset: 1496596480
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599132   25621 litert_lm_loader.cc:229] section_end_offset: 1496603252
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599219   25621 litert_lm_loader.cc:90] model_type: tf_lite_vision_encoder
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599291   25621 litert_lm_loader.cc:225] section_index: 7
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599361   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599420   25621 litert_lm_loader.cc:228] section_begin_offset: 1496612864
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599482   25621 litert_lm_loader.cc:229] section_end_offset: 1715702984
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599546   25621 litert_lm_loader.cc:90] model_type: tf_lite_vision_adapter
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599640   25621 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599717   25621 litert_lm_loader.cc:225] section_index: 8
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599788   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599850   25621 litert_lm_loader.cc:228] section_begin_offset: 1715716096
+2026-05-14 23:19:45.599 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599914   25621 litert_lm_loader.cc:229] section_end_offset: 1720443208
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.599983   25621 litert_lm_loader.cc:90] model_type: tf_lite_end_of_vision
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600045   25621 litert_lm_loader.cc:225] section_index: 9
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600112   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600170   25621 litert_lm_loader.cc:228] section_begin_offset: 1720451072
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600238   25621 litert_lm_loader.cc:229] section_end_offset: 1720457844
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600304   25621 litert_lm_loader.cc:90] model_type: tf_lite_prefill_decode
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600368   25621 litert_lm_loader.cc:225] section_index: 10
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600429   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600482   25621 litert_lm_loader.cc:228] section_begin_offset: 1720467456
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600536   25621 litert_lm_loader.cc:229] section_end_offset: 2538742640
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600618   25621 litert_lm_loader.cc:90] model_type: tf_lite_mtp_drafter
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600675   25621 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600734   25621 litert_lm_loader.cc:225] section_index: 11
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600788   25621 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600841   25621 litert_lm_loader.cc:228] section_begin_offset: 2538749952
+2026-05-14 23:19:45.600 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.600893   25621 litert_lm_loader.cc:229] section_end_offset: 2583082648
+2026-05-14 23:19:45.602 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.602683   25621 engine_impl.cc:322] New model files have LlmModelType, loading tokenizer asynchronously
+2026-05-14 23:19:45.603 23217-25621 native                  com.example.nightjournal             W  W0000 00:00:1778780985.603143   25621 litert_lm_loader.h:148] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+2026-05-14 23:19:45.603 23217-25621 native                  com.example.nightjournal             W  W0000 00:00:1778780985.603306   25621 litert_lm_loader.h:148] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+2026-05-14 23:19:45.604 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.604369   25621 engine_settings.cc:98] The Main backend constraint is not set.
+2026-05-14 23:19:45.604 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.604569   25621 engine_settings.cc:95] The Audio backend constraint is matched: CPU
+2026-05-14 23:19:45.607 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.604673   25621 engine_settings.cc:340] The validated engine settings: EngineSettings: 
+                                                                                                      MainExecutorSettings: backend: GPU
+                                                                                                    backend_config:
+                                                                                                    max_top_k: 1
+                                                                                                    
+                                                                                                    max_tokens: 4096
+                                                                                                    activation_data_type: Not set
+                                                                                                    max_num_images: 0
+                                                                                                    lora_rank: 0
+                                                                                                    cache_dir: 
+                                                                                                    cache_file: Not set
+                                                                                                    litert_dispatch_lib_dir: Not set
+                                                                                                    model_assets: model_path: /data/user/0/com.example.nightjournal/files/gemma-4-E2B-it.litertlm
+                                                                                                    fake_weights_mode: FAKE_WEIGHTS_NONE
+                                                                                                    
+                                                                                                    advanced_settings: prefill_batch_sizes: []
+                                                                                                    num_output_candidates: 1
+                                                                                                    configure_magic_numbers: true
+                                                                                                    verify_magic_numbers: false
+                                                                                                    clear_kv_cache_before_prefill: true
+                                                                                                    num_logits_to_print_after_decode: 0
+                                                                                                    gpu_madvise_original_shared_tensors: true
+                                                                                                    is_benchmark: false
+                                                                                                    preferred_device_substr: 
+                                                                                                    num_threads_to_upload: -1
+                                                                                                    num_threads_to_compile: -1
+                                                                                                    convert_weights_on_gpu: true
+                                                                                                    wait_for_weights_conversion_complete_in_benchmark: true
+                                                                                                    optimize_shader_compilation: true
+                                                                                                    cache_compiled_shaders_only: false
+                                                                                                    share_constant_tensors: true
+                                                                                                    sampler_handles_input: true
+                                                                                                    allow_src_quantized_fc_conv_ops: true
+                                                                                                    hint_waiting_for_completion: false
+                                                                                                    gpu_context_low_priority: Not set
+                                                                                                    enable_speculative_decoding: false
+                                                                                                    disable_delegate_clustering: true
+                                                                                                    hint_kernel_batch_size: Not set
+                                                                                                    
+                                                                                                      LlmMetadata: MessageLite at 0x77edce5a58  BenchmarkParams: Not set
+                                                                                                      VisionExecutorSettings: Not set
+                                                                                                      AudioExecutorSettings: AudioExecutorSettings: 
+                                                                                                    ModelAssets: model_path: /data/user/0/com.example.nightjournal/files/gemma-4-E2B-it.litertlm
+                                                                                                    fake_weights_mode: FAKE_WEIGHTS_NONE
+                                                                                                    
+                                                                                                    MaxSequenceLength: 4096
+                                                                                                    Backend: CPU
+                                                                                                    BundledWithMainModel: true
+                                                                                                    NumThreads(CPU only): 4
+                                                                                                    AudioStreamingEnabled: false
+                                                                                                      ParallelFileSectionLoading: true
+2026-05-14 23:19:45.610 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.610357   25621 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+2026-05-14 23:19:45.610 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780985.610566   25621 model_resources_litert_lm.cc:68] litert model size: 818275184
+2026-05-14 23:19:45.903 23217-23245 le.nightjourna          com.example.nightjournal             I  NativeAlloc concurrent copying GC freed 999KB AllocSpace bytes, 10(240KB) LOS objects, 49% free, 6490KB/12MB, paused 150us,60us total 102.982ms
+2026-05-14 23:19:46.664 23217-25621 litert                  com.example.nightjournal             I  [environment.cc:30] Creating LiteRT environment with options
+2026-05-14 23:19:46.664 23217-25621 litert                  com.example.nightjournal             W  [auto_registration.cc:78] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+2026-05-14 23:19:46.665 23217-25621 litert                  com.example.nightjournal             I  [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77ed6f8180, name=LiteRT GPU
+2026-05-14 23:19:46.665 23217-25621 litert                  com.example.nightjournal             I  [gpu_registry.cc:149] Statically linked GPU accelerator registered.
+2026-05-14 23:19:46.665 23217-25621 litert                  com.example.nightjournal             I  [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x77ed872540, name=CpuAccelerator
+2026-05-14 23:19:46.665 23217-25621 litert                  com.example.nightjournal             I  [cpu_registry.cc:40] CPU accelerator registered.
+2026-05-14 23:19:46.668 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780986.668799   25621 llm_executor_settings_utils.cc:178] Setting serialization dir: /data/user/0/com.example.nightjournal/files
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:97] Loaded: num_subgraphs=976, num_signatures=4
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=decode, subgraph_index=0, num_tensors=2703, num_inputs=35, num_outputs=32, num_ops=2068
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=prefill_1024, subgraph_index=1, num_tensors=1454, num_inputs=35, num_outputs=30, num_ops=1107
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=prefill_128, subgraph_index=2, num_tensors=1454, num_inputs=35, num_outputs=30, num_ops=1107
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=verify, subgraph_index=3, num_tensors=2887, num_inputs=35, num_outputs=32, num_ops=2243
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:109] Magic number configs: num_configs=1
+2026-05-14 23:19:46.669 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:116]   config[0]: magic_number=32003, target_number=4096, signature_prefix=null
+2026-05-14 23:19:46.672 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 439 tensors of signature decode have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:46.673 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 271 tensors of signature prefill_1024 have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:46.674 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 270 tensors of signature prefill_128 have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:46.676 23217-25621 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 444 tensors of signature verify have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:46.676 23217-25621 litert                  com.example.nightjournal             I  [compiled_model.cc:719] Flatbuffer model initialized directly from incoming litert model.
+2026-05-14 23:19:46.692 23217-25621 tflite                  com.example.nightjournal             I  Initialized TensorFlow Lite runtime.
+2026-05-14 23:19:46.805 23217-25621 libc                    com.example.nightjournal             E  Access denied finding property "ro.mediatek.platform"
+2026-05-14 23:19:46.805  5085-5085  audit                   auditd                               E  type=1327 audit(1778780986.799:796273): proctitle="com.example.nightjournal"
+2026-05-14 23:19:46.962 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780986.962010   25621 delegate_opencl.cc:563] options->hint_waiting_for_completion: false
+2026-05-14 23:19:46.962 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780986.962206   25621 delegate_opencl.cc:565] options->kernel_batch_size: -1
+2026-05-14 23:19:46.969 23217-25621 litert                  com.example.nightjournal             I  [environment.cc:41] Adding options to the existing LiteRT environment
+2026-05-14 23:19:46.971 23217-25621 tflite                  com.example.nightjournal             I  Loaded OpenCL library with dlopen.
+2026-05-14 23:19:46.974 23217-25621 litert                  com.example.nightjournal             I  [gpu_environment.cc:217] Created OpenCL device from provided device id and platform id.
+2026-05-14 23:19:46.975 23217-25621 litert                  com.example.nightjournal             I  [gpu_environment.cc:280] Reusing provided EGL environment.
+2026-05-14 23:19:46.975 23217-25621 litert                  com.example.nightjournal             I  [gpu_environment.h:152] Created LiteRT GpuEnvironment.
+2026-05-14 23:19:46.975 23217-25621 litert                  com.example.nightjournal             I  [environment.cc:41] Adding options to the existing LiteRT environment
+2026-05-14 23:19:46.987 23217-25621 tflite                  com.example.nightjournal             I  Replacing 2068 out of 2068 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 0.
+2026-05-14 23:19:48.649 23217-23249 OpenGLRenderer          com.example.nightjournal             I  Davey! duration=1372ms; Flags=2, FrameTimelineVsyncId=117899464, IntendedVsync=2141463071385907, Vsync=2141463071385907, InputEventId=0, HandleInputStart=2141463071385907, AnimationStart=2141463071385907, PerformTraversalsStart=2141463071385907, DrawStart=2141463071385907, FrameDeadline=2141463104719239, FrameInterval=0, FrameStartTime=16666666, SyncQueued=2141463075863203, SyncStart=2141463075872664, IssueDrawCommandsStart=2141463076659587, SwapBuffers=2141464439175856, FrameCompleted=2141464443399548, DequeueBufferDuration=958769, QueueBufferDuration=1827577, GpuCompleted=2141464440404433, SwapBuffersCompleted=2141464443399548, DisplayPresentTime=0, 
+2026-05-14 23:19:51.501 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 0
+2026-05-14 23:19:51.502 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:51.602 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 1
+2026-05-14 23:19:51.603 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:52.935 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 0
+2026-05-14 23:19:52.936 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:53.007 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:53.018 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  ViewPostIme pointer 1
+2026-05-14 23:19:53.019 23217-23217 MSHandlerLifeCycle      com.example.nightjournal             I  isMultiSplitHandlerRequested: windowingMode=1 isFullscreen=true isPopOver=false isHidden=false skipActivityType=false isHandlerType=true this: DecorView@60e7b7f[MainActivity]
+2026-05-14 23:19:54.654 23217-25623 GemmaEngine             com.example.nightjournal             D  Initializing engine…
+2026-05-14 23:19:54.655 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.655673   25623 litert_lm_loader.cc:173] LitertLmLoader::Initialize
+2026-05-14 23:19:54.661 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.661888   25623 litert_lm_loader.cc:196] mmap_status is ok
+2026-05-14 23:19:54.663 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663242   25623 litert_lm_loader.cc:201] status: OK
+2026-05-14 23:19:54.663 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663441   25623 litert_lm_loader.cc:202] major_version: 1
+2026-05-14 23:19:54.663 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663614   25623 litert_lm_loader.cc:203] minor_version: 5
+2026-05-14 23:19:54.663 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663751   25623 litert_lm_loader.cc:204] patch_version: 0
+2026-05-14 23:19:54.663 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663871   25623 litert_lm_loader.cc:225] section_index: 0
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.663987   25623 litert_lm_loader.cc:226] section_data_type: LlmMetadataProto
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664101   25623 litert_lm_loader.cc:228] section_begin_offset: 16384
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664211   25623 litert_lm_loader.cc:229] section_end_offset: 28576
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664291   25623 litert_lm_loader.cc:225] section_index: 1
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664348   25623 litert_lm_loader.cc:226] section_data_type: SP_Tokenizer
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664398   25623 litert_lm_loader.cc:228] section_begin_offset: 32768
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664449   25623 litert_lm_loader.cc:229] section_end_offset: 4721781
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664508   25623 litert_lm_loader.cc:90] model_type: tf_lite_embedder
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664571   25623 litert_lm_loader.cc:225] section_index: 2
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664631   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664686   25623 litert_lm_loader.cc:228] section_begin_offset: 4734976
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664740   25623 litert_lm_loader.cc:229] section_end_offset: 108546696
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664802   25623 litert_lm_loader.cc:90] model_type: tf_lite_per_layer_embedder
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664866   25623 litert_lm_loader.cc:225] section_index: 3
+2026-05-14 23:19:54.664 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664931   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.664986   25623 litert_lm_loader.cc:228] section_begin_offset: 108560384
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665039   25623 litert_lm_loader.cc:229] section_end_offset: 1393078776
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665097   25623 litert_lm_loader.cc:90] model_type: tf_lite_audio_encoder_hw
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665151   25623 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665200   25623 litert_lm_loader.cc:225] section_index: 4
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665252   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665298   25623 litert_lm_loader.cc:228] section_begin_offset: 1393082368
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665347   25623 litert_lm_loader.cc:229] section_end_offset: 1487134648
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665400   25623 litert_lm_loader.cc:90] model_type: tf_lite_audio_adapter
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665450   25623 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665509   25623 litert_lm_loader.cc:225] section_index: 5
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665565   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.665 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.665725   25623 litert_lm_loader.cc:228] section_begin_offset: 1487142912
+2026-05-14 23:19:54.666 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.666447   25623 litert_lm_loader.cc:229] section_end_offset: 1496584156
+2026-05-14 23:19:54.666 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.666669   25623 litert_lm_loader.cc:90] model_type: tf_lite_end_of_audio
+2026-05-14 23:19:54.666 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.666831   25623 litert_lm_loader.cc:225] section_index: 6
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.666992   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667123   25623 litert_lm_loader.cc:228] section_begin_offset: 1496596480
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667318   25623 litert_lm_loader.cc:229] section_end_offset: 1496603252
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667438   25623 litert_lm_loader.cc:90] model_type: tf_lite_vision_encoder
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667534   25623 litert_lm_loader.cc:225] section_index: 7
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667665   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.667 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667788   25623 litert_lm_loader.cc:228] section_begin_offset: 1496612864
+2026-05-14 23:19:54.668 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.667909   25623 litert_lm_loader.cc:229] section_end_offset: 1715702984
+2026-05-14 23:19:54.668 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.668316   25623 litert_lm_loader.cc:90] model_type: tf_lite_vision_adapter
+2026-05-14 23:19:54.668 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.668480   25623 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.668618   25623 litert_lm_loader.cc:225] section_index: 8
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669182   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669303   25623 litert_lm_loader.cc:228] section_begin_offset: 1715716096
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669419   25623 litert_lm_loader.cc:229] section_end_offset: 1720443208
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669538   25623 litert_lm_loader.cc:90] model_type: tf_lite_end_of_vision
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669713   25623 litert_lm_loader.cc:225] section_index: 9
+2026-05-14 23:19:54.669 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669861   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.669981   25623 litert_lm_loader.cc:228] section_begin_offset: 1720451072
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670113   25623 litert_lm_loader.cc:229] section_end_offset: 1720457844
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670238   25623 litert_lm_loader.cc:90] model_type: tf_lite_prefill_decode
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670351   25623 litert_lm_loader.cc:225] section_index: 10
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670486   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670594   25623 litert_lm_loader.cc:228] section_begin_offset: 1720467456
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670714   25623 litert_lm_loader.cc:229] section_end_offset: 2538742640
+2026-05-14 23:19:54.670 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670851   25623 litert_lm_loader.cc:90] model_type: tf_lite_mtp_drafter
+2026-05-14 23:19:54.671 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.670959   25623 litert_lm_loader.cc:219] section_backend_constraint: cpu
+2026-05-14 23:19:54.671 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.671479   25623 litert_lm_loader.cc:225] section_index: 11
+2026-05-14 23:19:54.671 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.671686   25623 litert_lm_loader.cc:226] section_data_type: TFLiteModel
+2026-05-14 23:19:54.672 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.671835   25623 litert_lm_loader.cc:228] section_begin_offset: 2538749952
+2026-05-14 23:19:54.672 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.672077   25623 litert_lm_loader.cc:229] section_end_offset: 2583082648
+2026-05-14 23:19:54.672 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.672592   25623 engine_impl.cc:322] New model files have LlmModelType, loading tokenizer asynchronously
+2026-05-14 23:19:54.674 23217-25623 native                  com.example.nightjournal             W  W0000 00:00:1778780994.674513   25623 litert_lm_loader.h:148] TFLite model type: TF_LITE_PREFILL_DECODE not found for backend constraints. Skipping.
+2026-05-14 23:19:54.674 23217-25623 native                  com.example.nightjournal             W  W0000 00:00:1778780994.674720   25623 litert_lm_loader.h:148] TFLite model type: TF_LITE_VISION_ENCODER not found for backend constraints. Skipping.
+2026-05-14 23:19:54.675 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.674928   25623 engine_settings.cc:98] The Main backend constraint is not set.
+2026-05-14 23:19:54.675 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.675089   25623 engine_settings.cc:95] The Audio backend constraint is matched: CPU
+2026-05-14 23:19:54.675 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.675225   25623 engine_settings.cc:340] The validated engine settings: EngineSettings: 
+                                                                                                      MainExecutorSettings: backend: GPU
+                                                                                                    backend_config:
+                                                                                                    max_top_k: 1
+                                                                                                    
+                                                                                                    max_tokens: 4096
+                                                                                                    activation_data_type: Not set
+                                                                                                    max_num_images: 0
+                                                                                                    lora_rank: 0
+                                                                                                    cache_dir: 
+                                                                                                    cache_file: Not set
+                                                                                                    litert_dispatch_lib_dir: Not set
+                                                                                                    model_assets: model_path: /data/user/0/com.example.nightjournal/files/gemma-4-E2B-it.litertlm
+                                                                                                    fake_weights_mode: FAKE_WEIGHTS_NONE
+                                                                                                    
+                                                                                                    advanced_settings: prefill_batch_sizes: []
+                                                                                                    num_output_candidates: 1
+                                                                                                    configure_magic_numbers: true
+                                                                                                    verify_magic_numbers: false
+                                                                                                    clear_kv_cache_before_prefill: true
+                                                                                                    num_logits_to_print_after_decode: 0
+                                                                                                    gpu_madvise_original_shared_tensors: true
+                                                                                                    is_benchmark: false
+                                                                                                    preferred_device_substr: 
+                                                                                                    num_threads_to_upload: -1
+                                                                                                    num_threads_to_compile: -1
+                                                                                                    convert_weights_on_gpu: true
+                                                                                                    wait_for_weights_conversion_complete_in_benchmark: true
+                                                                                                    optimize_shader_compilation: true
+                                                                                                    cache_compiled_shaders_only: false
+                                                                                                    share_constant_tensors: true
+                                                                                                    sampler_handles_input: true
+                                                                                                    allow_src_quantized_fc_conv_ops: true
+                                                                                                    hint_waiting_for_completion: false
+                                                                                                    gpu_context_low_priority: Not set
+                                                                                                    enable_speculative_decoding: false
+                                                                                                    disable_delegate_clustering: true
+                                                                                                    hint_kernel_batch_size: Not set
+                                                                                                    
+                                                                                                      LlmMetadata: MessageLite at 0x77ecbf6a58  BenchmarkParams: Not set
+                                                                                                      VisionExecutorSettings: Not set
+                                                                                                      AudioExecutorSettings: AudioExecutorSettings: 
+                                                                                                    ModelAssets: model_path: /data/user/0/com.example.nightjournal/files/gemma-4-E2B-it.litertlm
+                                                                                                    fake_weights_mode: FAKE_WEIGHTS_NONE
+                                                                                                    
+                                                                                                    MaxSequenceLength: 4096
+                                                                                                    Backend: CPU
+                                                                                                    BundledWithMainModel: true
+                                                                                                    NumThreads(CPU only): 4
+                                                                                                    AudioStreamingEnabled: false
+                                                                                                      ParallelFileSectionLoading: true
+2026-05-14 23:19:54.676 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.676180   25623 model_resources_litert_lm.cc:67] model_type: TF_LITE_PREFILL_DECODE
+2026-05-14 23:19:54.676 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780994.676339   25623 model_resources_litert_lm.cc:68] litert model size: 818275184
+2026-05-14 23:19:54.710 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780994.709962   25621 delegate_kernel.cc:282] Total 32 external tensors are used for delegate inputs and outputs
+2026-05-14 23:19:54.710 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780994.710129   25621 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:19:55.012 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780995.011980   25623 llm_executor_settings_utils.cc:178] Setting serialization dir: /data/user/0/com.example.nightjournal/files
+2026-05-14 23:19:55.186 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780995.186272   25621 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:19:55.340 23217-25621 tflite                  com.example.nightjournal             I  Replacing 1107 out of 1107 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 1.
+2026-05-14 23:19:55.374 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780995.373913   25621 delegate_kernel.cc:282] Total 31 external tensors are used for delegate inputs and outputs
+2026-05-14 23:19:55.374 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780995.374065   25621 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:19:56.244 23217-23259 OpenGLRenderer          com.example.nightjournal             I  Davey! duration=773ms; Flags=2, FrameTimelineVsyncId=117899996, IntendedVsync=2141471258694052, Vsync=2141471258694052, InputEventId=0, HandleInputStart=2141471258694052, AnimationStart=2141471258694052, PerformTraversalsStart=2141471258694052, DrawStart=2141471258694052, FrameDeadline=2141471292027384, FrameInterval=0, FrameStartTime=16666666, SyncQueued=2141471263219812, SyncStart=2141471263227889, IssueDrawCommandsStart=2141471264151812, SwapBuffers=2141471756622697, FrameCompleted=2141472031959889, DequeueBufferDuration=757307, QueueBufferDuration=1786770, GpuCompleted=2141472029587312, SwapBuffersCompleted=2141472031959889, DisplayPresentTime=0, 
+2026-05-14 23:19:56.425 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780996.425420   25621 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:19:56.461 23217-25621 tflite                  com.example.nightjournal             I  Replacing 1107 out of 1107 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 2.
+2026-05-14 23:19:56.492 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780996.491908   25621 delegate_kernel.cc:282] Total 31 external tensors are used for delegate inputs and outputs
+2026-05-14 23:19:56.492 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780996.492206   25621 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:19:56.971 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780996.971812   25621 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:19:56.986 23217-25621 tflite                  com.example.nightjournal             I  Replacing 2243 out of 2243 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 3.
+2026-05-14 23:19:57.065 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.064968   25621 delegate_kernel.cc:282] Total 32 external tensors are used for delegate inputs and outputs
+2026-05-14 23:19:57.065 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.065128   25621 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:19:57.810 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.810174   25621 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:97] Loaded: num_subgraphs=976, num_signatures=4
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=decode, subgraph_index=0, num_tensors=2703, num_inputs=35, num_outputs=32, num_ops=2068
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=prefill_1024, subgraph_index=1, num_tensors=1454, num_inputs=35, num_outputs=30, num_ops=1107
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=prefill_128, subgraph_index=2, num_tensors=1454, num_inputs=35, num_outputs=30, num_ops=1107
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:105]   signature=verify, subgraph_index=3, num_tensors=2887, num_inputs=35, num_outputs=32, num_ops=2243
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:109] Magic number configs: num_configs=1
+2026-05-14 23:19:57.852 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:116]   config[0]: magic_number=32003, target_number=4096, signature_prefix=null
+2026-05-14 23:19:57.856 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 439 tensors of signature decode have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:57.857 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 271 tensors of signature prefill_1024 have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:57.858 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 270 tensors of signature prefill_128 have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             I  [environment.cc:30] Creating LiteRT environment with options
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             W  [auto_registration.cc:78] NPU accelerator could not be loaded and registered: kLiteRtStatusErrorInvalidArgument.
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             I  [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7773b16420, name=LiteRT GPU
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             I  [gpu_registry.cc:149] Statically linked GPU accelerator registered.
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             I  [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7773b164e0, name=CpuAccelerator
+2026-05-14 23:19:57.860 23217-25621 litert                  com.example.nightjournal             I  [cpu_registry.cc:40] CPU accelerator registered.
+2026-05-14 23:19:57.862 23217-25623 litert                  com.example.nightjournal             I  [magic_number_utils.cc:425] 444 tensors of signature verify have been updated for magic number  32003 to target number 4096
+2026-05-14 23:19:57.862 23217-25623 litert                  com.example.nightjournal             I  [compiled_model.cc:719] Flatbuffer model initialized directly from incoming litert model.
+2026-05-14 23:19:57.872 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.872367   25621 model_resources_litert_lm.cc:67] model_type: TF_LITE_END_OF_AUDIO
+2026-05-14 23:19:57.872 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.872554   25621 model_resources_litert_lm.cc:68] litert model size: 6772
+2026-05-14 23:19:57.873 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.873453   25621 model_resources_litert_lm.cc:67] model_type: TF_LITE_END_OF_VISION
+2026-05-14 23:19:57.873 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.873565   25621 model_resources_litert_lm.cc:68] litert model size: 6772
+2026-05-14 23:19:57.875 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.875209   25621 model_resources_litert_lm.cc:67] model_type: TF_LITE_EMBEDDER
+2026-05-14 23:19:57.875 23217-25621 native                  com.example.nightjournal             I  I0000 00:00:1778780997.875348   25621 model_resources_litert_lm.cc:68] litert model size: 103811720
+2026-05-14 23:19:58.091 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780998.091059   25623 delegate_opencl.cc:563] options->hint_waiting_for_completion: false
+2026-05-14 23:19:58.091 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778780998.091253   25623 delegate_opencl.cc:565] options->kernel_batch_size: -1
+2026-05-14 23:19:58.103 23217-25623 tflite                  com.example.nightjournal             I  Replacing 2068 out of 2068 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 0.
+2026-05-14 23:19:59.889 23217-23249 OpenGLRenderer          com.example.nightjournal             I  Davey! duration=1465ms; Flags=2, FrameTimelineVsyncId=117900246, IntendedVsync=2141474165087609, Vsync=2141474165087609, InputEventId=0, HandleInputStart=2141474165087609, AnimationStart=2141474165087609, PerformTraversalsStart=2141474165087609, DrawStart=2141474165087609, FrameDeadline=2141474198420941, FrameInterval=0, FrameStartTime=16666666, SyncQueued=2141474169554272, SyncStart=2141474169563887, IssueDrawCommandsStart=2141474170369387, SwapBuffers=2141475615359425, FrameCompleted=2141475630575194, DequeueBufferDuration=70384, QueueBufferDuration=13009346, GpuCompleted=2141475616735155, SwapBuffersCompleted=2141475630575194, DisplayPresentTime=0, 
+2026-05-14 23:20:01.511 23217-23249 OpenGLRenderer          com.example.nightjournal             I  Davey! duration=1588ms; Flags=2, FrameTimelineVsyncId=117900248, IntendedVsync=2141475615130216, Vsync=2141475615130216, InputEventId=0, HandleInputStart=2141475615130216, AnimationStart=2141475615130216, PerformTraversalsStart=2141475615130216, DrawStart=2141475615130216, FrameDeadline=2141474215130272, FrameInterval=0, FrameStartTime=16666666, SyncQueued=2141475631030194, SyncStart=2141475631035194, IssueDrawCommandsStart=2141475631797771, SwapBuffers=2141476440825963, FrameCompleted=2141477203588116, DequeueBufferDuration=74577, QueueBufferDuration=63350885, GpuCompleted=2141477094952539, SwapBuffersCompleted=2141477203588116, DisplayPresentTime=0, 
+2026-05-14 23:20:03.229 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  MSG_WINDOW_FOCUS_CHANGED 0 1
+2026-05-14 23:20:08.158 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781008.150884   25623 delegate_kernel.cc:282] Total 32 external tensors are used for delegate inputs and outputs
+2026-05-14 23:20:08.160 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781008.159259   25623 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:20:08.483 23217-23217 InsetsSourceConsumer    com.example.nightjournal             D  ensureControlAlpha: for ITYPE_NAVIGATION_BAR on com.example.nightjournal/com.example.nightjournal.MainActivity
+2026-05-14 23:20:08.487 23217-23217 InsetsSourceConsumer    com.example.nightjournal             D  ensureControlAlpha: for ITYPE_STATUS_BAR on com.example.nightjournal/com.example.nightjournal.MainActivity
+2026-05-14 23:20:08.498 23217-23217 ViewRootIm...nActivity] com.example.nightjournal             I  MSG_WINDOW_FOCUS_CHANGED 1 1
+2026-05-14 23:20:08.514 23217-23217 InputMethodManager      com.example.nightjournal             D  startInputInner - Id : 0
+2026-05-14 23:20:08.514 23217-23217 InputMethodManager      com.example.nightjournal             I  startInputInner - mService.startInputOrWindowGainedFocus
+2026-05-14 23:20:09.053 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781009.053756   25623 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:20:09.112 23217-25623 tflite                  com.example.nightjournal             I  Replacing 1107 out of 1107 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 1.
+2026-05-14 23:20:09.154 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781009.154755   25623 delegate_kernel.cc:282] Total 31 external tensors are used for delegate inputs and outputs
+2026-05-14 23:20:09.154 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781009.154944   25623 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+2026-05-14 23:20:10.222 23217-23217 InputMethodManager      com.example.nightjournal             D  startInputInner - Id : 0
+2026-05-14 23:20:10.222 23217-23217 InputMethodManager      com.example.nightjournal             I  startInputInner - mService.startInputOrWindowGainedFocus
+2026-05-14 23:20:10.262 23217-23217 InputTransport          com.example.nightjournal             D  Input channel destroyed: 'ClientS', fd=107
+2026-05-14 23:20:10.264 23217-23217 InputMethodManager      com.example.nightjournal             D  startInputInner - Id : 0
+2026-05-14 23:20:10.264 23217-23217 InputMethodManager      com.example.nightjournal             I  startInputInner - mService.startInputOrWindowGainedFocus
+2026-05-14 23:20:10.423 23217-23249 OpenGLRenderer          com.example.nightjournal             I  Davey! duration=1172ms; Flags=2, FrameTimelineVsyncId=117900942, IntendedVsync=2141485037861453, Vsync=2141485037861453, InputEventId=0, HandleInputStart=2141485037861453, AnimationStart=2141485037861453, PerformTraversalsStart=2141485037861453, DrawStart=2141485037861453, FrameDeadline=2141485071194785, FrameInterval=0, FrameStartTime=16666666, SyncQueued=2141485042280226, SyncStart=2141485042285610, IssueDrawCommandsStart=2141485042782456, SwapBuffers=2141486204132917, FrameCompleted=2141486210216456, DequeueBufferDuration=1909539, QueueBufferDuration=4316654, GpuCompleted=2141486205222186, SwapBuffersCompleted=2141486210216456, DisplayPresentTime=0, 
+2026-05-14 23:20:10.925 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781010.925448   25623 delegate_kernel.cc:641] Initialized InferenceContext from serialized data.
+2026-05-14 23:20:10.984 23217-25623 tflite                  com.example.nightjournal             I  Replacing 1107 out of 1107 node(s) with delegate (LITERT_CL) node, yielding 1 partitions for subgraph 2.
+2026-05-14 23:20:11.037 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781011.037118   25623 delegate_kernel.cc:282] Total 31 external tensors are used for delegate inputs and outputs
+2026-05-14 23:20:11.037 23217-25623 native                  com.example.nightjournal             I  I0000 00:00:1778781011.037372   25623 delegate_kernel.cc:741] Initializing OpenCL-based API from serialized data.
+---------------------------- PROCESS ENDED (23217) for package com.example.nightjournal ----------------------------

@@ -1,0 +1,36 @@
+Night Journal is a private, offline-first journaling app powered entirely by on-device AI. Your thoughts never leave your phone.
+
+── PRIVATE BY DESIGN ──
+Everything stays on your device. No accounts, no cloud sync, no servers. Your journal is yours alone.
+
+── ON-DEVICE AI ──
+Powered by Google's Gemma AI model running locally on your phone:
+• Auto-detect your mood from what you write
+• Transcribe voice notes to text — fully offline
+• Extract calendar events from your entries and add them directly to your calendar
+• Generate a weekly recap highlighting themes and emotional patterns
+
+── VOICE NOTES ──
+Record your thoughts as voice notes. The app transcribes them on-device and adds the text directly to your entry. No internet required.
+
+── MOOD TRACKING ──
+Log your mood with every entry. View mood trends over time on the calendar and stats screens. Let the AI detect your mood automatically, or choose it yourself.
+
+── WEEKLY RECAP ──
+Every week, get a private AI-written summary of your entries — key themes, emotional patterns, and notable moments. Generated entirely on your device.
+
+── CALENDAR EVENTS ──
+Mention upcoming plans in your journal and Night Journal can extract them as calendar events, ready to add to your device calendar.
+
+── CUSTOMISABLE ──
+• Five colour themes
+• Editable AI system prompts — tune how the AI behaves
+• Custom activity buttons for quick hashtag logging (exercise, sleep, work, etc.)
+• Multiple AI model options to balance speed and quality
+
+── YOUR DATA ──
+• All journal entries stored locally in an encrypted SQLite database
+• Export everything as CSV at any time
+• No ads, no tracking, no analytics
+
+Night Journal requires a one-time download of an AI model file (~0.5–2.5 GB depending on your choice). After that, every feature works completely offline.

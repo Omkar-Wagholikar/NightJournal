@@ -1,0 +1,31 @@
+DATA SAFETY FORM — Answers for Google Play Console
+====================================================
+
+Does your app collect or share any of the required user data types?
+→ NO
+
+Does your app collect or share any personal or sensitive user data?
+→ NO — all data is stored locally on the device and never transmitted
+
+Data types collected:
+→ NONE (no data leaves the device)
+
+Data types shared with third parties:
+→ NONE
+
+Is all user data encrypted in transit?
+→ N/A — no user data is transmitted
+
+Do you provide a way for users to request that their data is deleted?
+→ YES — users can delete individual entries within the app, or uninstall the app to delete all data
+
+────────────────────────────────────────
+Notes for the reviewer:
+
+• The INTERNET permission is used only to download AI model files (not user data)
+  from huggingface.co on explicit user request.
+• The RECORD_AUDIO permission is used for voice notes processed entirely on-device.
+• All AI inference (mood detection, transcription, event extraction, recap) runs
+  on-device using Google's Gemma LiteRT model. No data is sent to any AI service.
+• The app has no analytics, crash reporting, advertising, or third-party SDKs
+  that transmit data.

@@ -1,0 +1,67 @@
+NIGHT JOURNAL — PLAY STORE RELEASE CHECKLIST
+============================================
+
+BEFORE FIRST SUBMISSION
+────────────────────────
+[ ] Decide final applicationId (cannot change after first publish)
+    Current: com.example.nightjournal
+    Suggested: com.nightjournal.app  (or your own domain reversed)
+    → Update in app/build.gradle.kts
+    → Update ProGuard rules in proguard-rules.pro
+    → Fresh install required (data migration not needed for first release)
+
+[ ] Generate release keystore (ONE TIME — back this up securely):
+    keytool -genkey -v \
+      -keystore nightjournal.jks \
+      -alias nightjournal \
+      -keyalg RSA -keysize 2048 -validity 10000
+    → Copy keystore.properties.template → keystore.properties
+    → Fill in passwords
+    → Back up nightjournal.jks to a safe location (cloud storage, USB, etc.)
+
+[ ] Host privacy policy:
+    → Push docs/privacy.html to GitHub
+    → Enable GitHub Pages on the repo (Settings → Pages → Deploy from /docs)
+    → Privacy policy URL will be: https://<username>.github.io/<repo>/privacy.html
+    → Enter this URL in Play Console → App content → Privacy policy
+
+BUILD
+─────
+[ ] ./gradlew bundleRelease
+[ ] Test the release AAB on a real device via Internal Testing track
+
+PLAY CONSOLE — APP SETUP
+────────────────────────
+[ ] Create app → Android → Free → Default language
+
+[ ] Store listing:
+    - Title: Night Journal  (30 chars max)
+    - Short description: copy from play-store/short-description.txt  (80 chars max)
+    - Full description: copy from play-store/full-description.txt  (4000 chars max)
+    - App icon: 512×512 PNG (no alpha on background)
+    - Feature graphic: 1024×500 PNG
+    - Screenshots: minimum 2 phone screenshots
+
+[ ] Content rating:
+    → Complete IARC questionnaire
+    → Expected rating: Everyone (no violence, no user-generated sharing)
+
+[ ] Target audience: All ages  (or 18+ if preferred)
+
+[ ] Ads: No ads
+
+[ ] Data Safety form:
+    → Answers in play-store/data-safety-answers.txt
+
+[ ] Privacy policy URL: https://<username>.github.io/<repo>/privacy.html
+
+PERMISSION DECLARATIONS (App content → Sensitive permissions)
+─────────────────────────────────────────────────────────────
+[ ] RECORD_AUDIO — copy justification from play-store/permission-justifications.txt
+[ ] INTERNET — copy justification from play-store/permission-justifications.txt
+
+RELEASE
+───────
+[ ] Upload AAB to Internal Testing → test on 1+ additional device
+[ ] Promote to Production
+[ ] First review: 3–7 days

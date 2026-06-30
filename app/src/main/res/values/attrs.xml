@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="bgPrimary"   format="color" />
+    <attr name="bgSecondary" format="color" />
+    <attr name="bgSurface"   format="color" />
+    <attr name="bgInput"     format="color" />
+    <attr name="bgTertiary"  format="color" />
+</resources>

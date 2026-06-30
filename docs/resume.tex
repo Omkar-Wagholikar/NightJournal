@@ -1,0 +1,153 @@
+\documentclass[a4paper]{resume}
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in,paperheight=12in]{geometry}   
+
+% \documentclass[legalpaper]{resume}                                    \usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry}
+
+% \documentclass[a4paper]{resume}
+% \usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry} 
+
+% Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+\name{Omkar Wagholikar}
+\address{+91 9604779804 \\ omkarrwagholikar@gmail.com \\ \href{https://github.com/Omkar-Wagholikar}{github.com/Omkar-Wagholikar} \\ \href{https://linkedin.com/in/omkar-wagholikar}{linkedin.com/in/omkar-wagholikar}}
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+\vspace{-0.9em}
+\begin{rSection}{Education}
+
+{\bf Pune Institute of Computer Technology} \hfill July 2021 - July 2025\\
+  Bachelor of Engineering - Computer Engineering \hfill CGPA: 8.8
+
+\end{rSection}
+\vspace{-0.9em}
+%----------------------------------------------------------------------------------------
+%	TECHNICAL SKILLS SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Technical Skills}
+
+\begin{tabular}{ l l }
+    \textbf{Frameworks}: Node.js, Django, Elastic Search &
+    \textbf{Technologies}: RabbitMQ, Kafka, AWS Services \\
+ 
+    
+    \textbf{Languages}:  Java, Python, JavaScript &
+    \textbf{Databases}: PostgreSQL, MongoDB, MySQL, Redis\\
+    
+    \textbf{AI Tools}: Claude Code, GitHub Copilot, AWS Bedrock & \\
+\end{tabular}
+
+\end{rSection}
+\vspace{-0.9em}
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+% \vspace{-1em}
+\begin{rSection}{Experience}
+
+\textbf{Associate Software Development Engineer} \hfill July 2025 – Current\\
+NiCE Ltd \hfill Pune
+\begin{itemize}
+\vspace{-0.7em}
+\setlength\itemsep{-0.7em}
+    \item Fixed infinite reprocessing issue in DLQ by debugging and correcting routing logic to prevent repeated retries.
+    \item Designed document ingestion pipelines with checkpointing, batch processing, retry logic, and failure handling.
+    \item Developed custom AppFlow connectors featuring batch validation and parallel processing for data uploads.
+    \item Leveraged AWS services like Bedrock, Lambda, Batch for building scalable, event-driven cloud solutions.
+\end{itemize}
+
+\textbf{Project Assistant} \hfill October 2024 – February 2025 \\
+Pune Knowledge Cluster \hfill Pune
+\begin{itemize}
+\vspace{-0.7em}
+\setlength\itemsep{-0.7em}
+    \item Developed, architected and deployed a full-stack platform for a national level data challenge competition.
+    \item Created internal tools for streamlined communication, contact registration, and workflow automation.
+\end{itemize}
+
+\textbf{Software Engineering Intern} \hfill June 2024 – August 2024 \\
+Digital and Technology, General Mills India  \hfill  Mumbai
+\begin{itemize}
+\vspace{-0.7em}
+\setlength\itemsep{-0.7em}
+    \item Worked with the Data Engineering team on a commercial File Data Ingestion project utilizing BigQuery.
+    \item Established standardized procedures for incoming file management via shared mailbox and GCP Buckets.
+    \item Executed the FDI process with data quality checks using DBT, integrated into Airflow DAGs with Python.
+\end{itemize}
+
+\textbf{Research Associate} \hfill November 2023 – February 2024 \\
+Pune Knowledge Cluster \hfill Pune
+\begin{itemize}\vspace{-0.7em}
+\setlength\itemsep{-0.7em}
+    \item Developed solutions for Central Government Problem Statement using Docker, Elastic Search, and DRF.
+    \item Led the full project lifecycle from requirement analysis to system design, development, and deployment.
+    \item Implemented a custom Information Retrieval (IR) System using RAG to assist social healthcare workers.
+\end{itemize}
+
+\end{rSection}
+\vspace{-0.9em}
+%----------------------------------------------------------------------------------------
+%	PROJECTS SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Projects}
+
+
+\href{https://github.com/Project-MAVIS/Backend}{\textbf{Project MAVIS: Media Authenticity Verification and Integrity System}} (Django, OpenCV, PyTorch)\hfill \\
+BE Project \hfill 
+\begin{itemize}\vspace{-0.7em}
+\setlength\itemsep{-0.5em}
+    \item Establish provenance and media authenticity using system Leveraged hardware-backed security, advanced steganographic and cryptographic technologies.
+    \item Engineered multi-layered approaches using Wavelet-DCT, GAN-based steganographic watermarking and Reed-Solomon encoding, ensuring tamper-resistance and robust data embedding against various distortions.
+\end{itemize}
+
+
+\href{https://pypi.org/project/brags/}{\textbf{BRAGS: Build your own RAGs}} (Python, Go, LangChain)\hfill Sept 2025 - Current
+% PICT IEEE Student Branch \\
+\begin{itemize}\vspace{-0.7em}
+\setlength\itemsep{-0.5em}
+\item Python package for easily deploying custom Retrieval-Augmented Generation (RAG) pipelines.
+\item Integrated a background Go file watcher to continuously monitor a document folder and keep the vector database synchronized in real time.
+\item Combined Python for RAG orchestration with a Go watcher process to automate document ingestion and vector index updates by listening and debouncing OS level events.
+\end{itemize}
+
+\href{https://github.com/Omkar-Wagholikar/Termion}{\textbf{Termion: Terminal Emulator}} (Rust, egui, nix)\hfill 2025
+\begin{itemize}\vspace{-0.7em}
+\setlength\itemsep{-0.5em}
+\item Built a terminal emulator from scratch using PTY (pseudoterminal) for shell communication and egui.
+\item Implemented ANSI escape code parsing for colored terminal output, non-blocking I/O, and command history.
+\end{itemize}
+\end{rSection}
+
+\vspace{-1em}
+%----------------------------------------------------------------------------------------
+%	EXTRA-CURRICULAR ACTIVITIES SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Extra-Curricular Activities}
+
+\begin{itemize}\vspace{-0.3em}
+\setlength\itemsep{-0.5em}
+    % \item Wrote and shot reels with PICT Newsletter and Brochure Club, to increase awareness about technology.
+    \item \textbf{Hackathon Team Leader}:\vspace{-0.1em}
+    \begin{itemize}\vspace{-0.5em}
+    \setlength\itemsep{-0.5em}
+        \item Winner: PICT’s Impetus and Concepts
+        \item Winner: Nexus 2.0 (Army Institute of Technology)
+        \item Top 5: Innovation ‘25 (Cummins College of Engineering)
+    \end{itemize}
+    \item \textbf{Open Source Contributor}: \href{https://github.com/CircuitVerse/CircuitVerse}{CircuitVerse} — \href{https://github.com/CircuitVerse/CircuitVerse/pulls?q=is%3Apr+author%3AOmkar-Wagholikar+is%3Aclosed}{3 merged PRs} (bug fixes, refactoring) and \href{https://github.com/CircuitVerse/CircuitVerse/issues?q=is%3Aissue%20state%3Aclosed%20author%3AOmkar-Wagholikar}{1 issue} reported.
+    \item Accepted speaker for a talk on \href{https://fossunited.org/c/pune/2026-march/cfp/38r9ib8ar8}{Unix file descriptors and PTY internals} at \href{https://fossunited.org/}{FOSS United
+   Pune}, April 2026.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
