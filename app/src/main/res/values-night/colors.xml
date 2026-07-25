@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App backgrounds — night mode -->
+    <color name="bg_primary">#0F1013</color>
+    <color name="bg_secondary">#17181D</color>
+    <color name="bg_tertiary">#24252C</color>
+    <color name="bg_surface">#1F2026</color>
+    <color name="bg_input">#1B1C22</color>
+
+    <!-- Borders -->
+    <color name="border_subtle">#23242B</color>
+    <color name="border_card">#2A2B33</color>
+    <color name="border_strong">#3D3E48</color>
+    <color name="border_nav">#23242B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F4F4F6</color>
+    <color name="text_secondary">#D7D8DE</color>
+    <color name="text_muted">#9CA0AB</color>
+    <color name="text_hint">#6F7380</color>
+    <color name="text_placeholder">#52555F</color>
+
+    <!-- Accent — brighter green for dark surfaces -->
+    <color name="accent">#0DCF5A</color>
+    <color name="accent_light">#3BE47D</color>
+    <color name="accent_dim">#0F2E1C</color>
+    <color name="accent_glow">#0DCF5A</color>
+
+    <!-- Mood colors — lifted for dark backgrounds -->
+    <color name="mood_joyful">#C084FC</color>
+    <color name="mood_joyful_bg">#2B1D42</color>
+    <color name="mood_good">#4ADE80</color>
+    <color name="mood_good_bg">#123321</color>
+    <color name="mood_okay">#FBBF24</color>
+    <color name="mood_okay_bg">#3A2B10</color>
+    <color name="mood_calm">#60A5FA</color>
+    <color name="mood_calm_bg">#16263E</color>
+    <color name="mood_low">#F87171</color>
+    <color name="mood_low_bg">#3B1717</color>
+
+    <!-- Waveform -->
+    <color name="wave_inactive">#2C2D35</color>
+    <color name="wave_active">#0DCF5A</color>
+    <color name="wave_bright">#3BE47D</color>
+    <color name="wave_saved">#4B4D57</color>
+
+    <!-- Misc -->
+    <color name="divider">#23242B</color>
+
+    <!-- Tag colors — night -->
+    <color name="tag_work_bg">#16263E</color>
+    <color name="tag_work_text">#93C5FD</color>
+    <color name="tag_sleep_bg">#2B1D42</color>
+    <color name="tag_sleep_text">#D8B4FE</color>
+    <color name="tag_exercise_bg">#123321</color>
+    <color name="tag_exercise_text">#6EE7B7</color>
+
+    <!-- Theme variant accents — night -->
+    <color name="theme_blue_primary">#3B82F6</color>
+    <color name="theme_blue_variant">#2563EB</color>
+    <color name="theme_blue_secondary">#60A5FA</color>
+    <color name="theme_green_primary">#10B981</color>
+    <color name="theme_green_variant">#059669</color>
+    <color name="theme_green_secondary">#34D399</color>
+    <color name="theme_rose_primary">#EC4899</color>
+    <color name="theme_rose_variant">#DB2777</color>
+    <color name="theme_rose_secondary">#F472B6</color>
+    <color name="theme_amber_primary">#F59E0B</color>
+    <color name="theme_amber_variant">#D97706</color>
+    <color name="theme_amber_secondary">#FBBF24</color>
+</resources>

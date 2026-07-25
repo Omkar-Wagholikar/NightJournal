@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="2dp">
+
+    <FrameLayout
+        android:id="@+id/fl_day_tile"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <!-- Mood color fill — background set programmatically -->
+        <View
+            android:id="@+id/v_tile_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- Today border ring — rounded rect stroke overlay -->
+        <View
+            android:id="@+id/v_today_ring"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cal_day_today"
+            android:visibility="gone" />
+
+        <!-- Day number centered in tile -->
+        <TextView
+            android:id="@+id/tv_day_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/text_muted" />
+
+    </FrameLayout>
+</LinearLayout>

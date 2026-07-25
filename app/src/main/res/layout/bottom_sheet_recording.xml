@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottom_sheet"
+    android:paddingBottom="36dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_drag_handle" />
+
+    <!-- Timer + discard row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:id="@+id/tv_recording_timer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="00:00"
+            android:textSize="40sp"
+            android:textColor="@color/text_primary"
+            android:fontFamily="monospace"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02" />
+
+        <ImageButton
+            android:id="@+id/btn_discard_recording"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_tool_btn"
+            android:src="@drawable/ic_close"
+            android:padding="10dp"
+            android:contentDescription="Discard recording" />
+
+    </LinearLayout>
+
+    <!-- Status label -->
+    <TextView
+        android:id="@+id/tv_recording_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/recording"
+        android:textSize="12sp"
+        android:textColor="@color/text_hint"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="20dp" />
+
+    <!-- ── Waveform visualiser ───────────────────────────────────────────── -->
+    <LinearLayout
+        android:id="@+id/ll_waveform"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="4dp">
+
+        <View android:id="@+id/waveform_bar_1"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_2"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_3"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_4"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_5"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_6"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+        <View android:id="@+id/waveform_bar_7"
+            android:layout_width="5dp" android:layout_height="44dp"
+            android:background="@drawable/bg_waveform_bar" />
+
+    </LinearLayout>
+
+    <!-- ── Transport controls ───────────────────────────────────────────── -->
+    <LinearLayout
+        android:id="@+id/ll_transport_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="12dp"
+        android:paddingBottom="28dp">
+
+        <!-- Pause / Resume: secondary, shown beside Stop while active -->
+        <ImageButton
+            android:id="@+id/btn_pause_recording"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_tool_btn"
+            android:src="@drawable/ic_pause"
+            android:padding="13dp"
+            android:contentDescription="Pause recording"
+            android:layout_marginEnd="20dp"
+            android:visibility="gone" />
+
+        <!-- Stop: large red circle — dominant action while recording -->
+        <ImageButton
+            android:id="@+id/btn_stop_recording"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_stop_button"
+            android:src="@drawable/ic_stop"
+            android:padding="20dp"
+            android:contentDescription="Stop recording"
+            android:visibility="gone" />
+
+        <!-- Play: large green circle — shown after recording is done -->
+        <ImageButton
+            android:id="@+id/btn_play_recording"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_record_button"
+            android:src="@drawable/ic_play"
+            android:padding="22dp"
+            android:contentDescription="Play voice note"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- ── AI action buttons ─────────────────────────────────────────────── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <Button
+            android:id="@+id/btn_transcribe"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:text="@string/transcribe"
+            style="@style/NightJournal.Button.Primary"
+            android:layout_marginEnd="8dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btn_extract_events"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:text="@string/extract_events"
+            style="@style/NightJournal.Button.Primary"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>

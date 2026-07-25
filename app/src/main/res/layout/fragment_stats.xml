@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/bgPrimary"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stats"
+            android:textSize="22sp"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif-medium"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="12dp" />
+
+        <!-- Period chips -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="12dp">
+
+            <TextView
+                android:id="@+id/chip_week"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Week"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:background="@color/transparent"
+                android:layout_marginEnd="6dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/chip_month"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Month"
+                android:textSize="13sp"
+                android:textColor="@color/text_primary"
+                android:background="@color/transparent"
+                android:layout_marginEnd="6dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/chip_year"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Year"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:background="@color/transparent"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+        <!-- Count card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="14dp"
+            android:layout_marginBottom="12dp"
+            style="@style/NightJournal.Card"
+            app:cardBackgroundColor="?attr/bgSecondary"
+            app:strokeColor="@color/border_card"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/tv_stats_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="52sp"
+                    android:textColor="?attr/colorSecondary"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:id="@+id/tv_stats_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="select a button below"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_hint" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Calendar card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="12dp"
+            style="@style/NightJournal.Card"
+            app:cardBackgroundColor="?attr/bgSecondary"
+            app:strokeColor="@color/border_card"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="8dp">
+
+                <!-- Month navigation — arrows hug the month text, centered as a group -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageButton
+                        android:id="@+id/btn_stats_prev_month"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:background="@color/transparent"
+                        android:src="@drawable/ic_chevron_left"
+                        android:contentDescription="Previous month" />
+
+                    <TextView
+                        android:id="@+id/tv_stats_month_year"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="14dp"
+                        android:textSize="16sp"
+                        android:textColor="@color/text_primary"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.08" />
+
+                    <ImageButton
+                        android:id="@+id/btn_stats_next_month"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:background="@color/transparent"
+                        android:src="@drawable/ic_chevron_right"
+                        android:contentDescription="Next month" />
+                </LinearLayout>
+
+                <!-- Day-of-week headers -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="7"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:paddingBottom="6dp">
+
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="SU"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="MO"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="TU"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="WE"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="TH"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="FR"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="SA"/>
+                </GridLayout>
+
+                <!-- Calendar grid -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_stats_calendar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Button grid section header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ACTIVITY BUTTONS"
+            style="@style/NightJournal.SectionHeader"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp" />
+
+        <!-- Button grid -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_button_grid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="16dp"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

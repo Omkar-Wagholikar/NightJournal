@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Program Files/Android/Android Studio/**)",
+      "Read(//c/Program Files/**)",
+      "WebFetch(domain:ai.google.dev)",
+      "WebSearch",
+      "WebFetch(domain:maven.google.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:dl.google.com)",
+      "WebFetch(domain:repo1.maven.org)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:fossunited.org)",
+      "WebFetch(domain:forum.fossunited.org)",
+      "Read(//home/omkarwhagholikar/Downloads/playground/**)",
+      "Read(//home/omkarwhagholikar/Downloads/**)",
+      "Bash(python3 *)",
+      "Bash(awk -F: '{print $1}')",
+      "Bash(convert --version)",
+      "Bash(java -version)",
+      "Read(//usr/lib/jvm/**)",
+      "Bash(xargs cat)",
+      "Bash(grep -E \"\\\\.\\(xml|java|kt\\)$\")",
+      "Bash(zip -r /home/omkarwhagholikar/Downloads/playground/archive-NightJournal/design_bundle.zip values/colors.xml values/themes.xml values/attrs.xml values/strings.xml layout menu/bottom_nav_menu.xml drawable -x \"*.png\")",
+      "Bash(unzip -l design_bundle.zip)",
+      "Bash(./gradlew :app:compileDebugKotlin -q)",
+      "Bash(./gradlew :app:processDebugResources -q)",
+      "Bash(./gradlew :app:assembleDebug -q)",
+      "Bash(adb devices *)",
+      "Bash(cd *)",
+      "Bash(adb shell *)",
+      "Bash(adb exec-out *)",
+      "Bash(adb pull *)"
+    ]
+  }
+}

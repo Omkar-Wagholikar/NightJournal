@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/bgPrimary">
+
+    <!-- Fragment container -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="88dp"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:layout_gravity="bottom"
+        android:background="?attr/bgPrimary"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/bottom_nav_item_tint"
+        app:itemTextColor="@color/bottom_nav_item_tint"
+        app:itemIconSize="24dp"
+        app:labelVisibilityMode="labeled"
+        app:itemActiveIndicatorStyle="@style/NightJournal.NavActiveIndicator"
+        app:itemTextAppearanceActive="@style/NightJournal.BottomNav.Label"
+        app:itemTextAppearanceInactive="@style/NightJournal.BottomNav.Label"
+        app:itemTextAppearanceActiveBoldEnabled="false"
+        app:activeIndicatorLabelPadding="4dp"
+        app:itemPaddingTop="10dp"
+        app:itemPaddingBottom="10dp"
+        style="@style/NightJournal.BottomNav" />
+
+    <!-- Scrim — full-screen dim overlay used while the FAB radial menu is open -->
+    <View
+        android:id="@+id/scrim_fab"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"
+        android:alpha="0"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Mini FAB: yesterday (animates LEFT from main FAB) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_yesterday"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="46dp"
+        android:backgroundTint="?attr/colorPrimary"
+        android:src="@drawable/ic_fab_yesterday"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        app:fabCustomSize="48dp"
+        app:elevation="8dp"
+        app:maxImageSize="22dp"
+        app:tint="@color/white"
+        app:borderWidth="0dp"
+        android:contentDescription="New entry for yesterday" />
+
+    <!-- Mini FAB: today (animates UP from main FAB) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_today"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="46dp"
+        android:backgroundTint="?attr/colorPrimary"
+        android:src="@drawable/ic_add"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        app:fabCustomSize="48dp"
+        app:elevation="8dp"
+        app:maxImageSize="22dp"
+        app:tint="@color/white"
+        app:borderWidth="0dp"
+        android:contentDescription="New entry for today" />
+
+    <!-- Mini FAB: other day (animates RIGHT from main FAB) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_other_day"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="46dp"
+        android:backgroundTint="?attr/colorPrimary"
+        android:src="@drawable/ic_nav_calendar"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        app:fabCustomSize="48dp"
+        app:elevation="8dp"
+        app:maxImageSize="22dp"
+        app:tint="@color/white"
+        app:borderWidth="0dp"
+        android:contentDescription="New entry for another date" />
+
+    <!-- Labels for the three mini FABs.
+         Each is statically positioned at the bottom center (collapsed state
+         coincides with the main FAB). When the menu opens we animate the label
+         with the same translation as its FAB, so it ends up directly under
+         the corresponding mini FAB once the spread completes. -->
+    <TextView
+        android:id="@+id/label_yesterday"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:text="Yesterday"
+        android:textSize="11sp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.04"
+        android:gravity="center"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        android:elevation="9dp" />
+
+    <TextView
+        android:id="@+id/label_today"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:text="Today"
+        android:textSize="11sp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.04"
+        android:gravity="center"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        android:elevation="9dp" />
+
+    <TextView
+        android:id="@+id/label_other_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:text="Select date"
+        android:textSize="11sp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.04"
+        android:gravity="center"
+        android:alpha="0"
+        android:scaleX="0"
+        android:scaleY="0"
+        android:visibility="gone"
+        android:elevation="9dp" />
+
+    <!-- Main FAB — centered over nav bar -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_new_entry"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="60dp"
+        android:backgroundTint="?attr/colorPrimary"
+        android:src="@drawable/ic_add"
+        app:fabCustomSize="52dp"
+        app:elevation="10dp"
+        app:pressedTranslationZ="14dp"
+        app:maxImageSize="22dp"
+        app:tint="@color/white"
+        app:borderWidth="0dp"
+        android:contentDescription="New entry" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
