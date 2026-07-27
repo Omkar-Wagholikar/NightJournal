@@ -12,7 +12,7 @@
         android:name="androidx.navigation.fragment.NavHostFragment"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginBottom="72dp"
+        android:layout_marginBottom="84dp"
         app:defaultNavHost="true"
         app:navGraph="@navigation/nav_graph" />
 
@@ -21,20 +21,22 @@
         android:layout_width="match_parent"
         android:layout_height="0.5dp"
         android:layout_gravity="bottom"
-        android:layout_marginBottom="72dp"
+        android:layout_marginBottom="84dp"
         android:background="@color/border_nav" />
 
     <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_nav"
         android:layout_width="match_parent"
-        android:layout_height="72dp"
+        android:layout_height="84dp"
         android:layout_gravity="bottom"
         android:background="?attr/bgPrimary"
         app:menu="@menu/bottom_nav_menu"
         app:itemIconTint="@color/bottom_nav_item_tint"
         app:itemTextColor="@color/bottom_nav_item_tint"
-        app:itemIconSize="22dp"
+        app:itemIconSize="20dp"
+        app:itemPaddingTop="10dp"
+        app:itemPaddingBottom="8dp"
         app:labelVisibilityMode="labeled"
         style="@style/NightJournal.BottomNav" />
 
@@ -55,7 +57,7 @@
         android:layout_width="48dp"
         android:layout_height="48dp"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="30dp"
+        android:layout_marginBottom="60dp"
         android:backgroundTint="?attr/colorPrimary"
         android:src="@drawable/ic_fab_yesterday"
         android:alpha="0"
@@ -67,6 +69,7 @@
         app:maxImageSize="22dp"
         app:tint="@color/white"
         app:borderWidth="0dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.NightJournal.Circle"
         android:contentDescription="New entry for yesterday" />
 
     <!-- Mini FAB: today (animates UP from main FAB) -->
@@ -75,7 +78,7 @@
         android:layout_width="48dp"
         android:layout_height="48dp"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="30dp"
+        android:layout_marginBottom="60dp"
         android:backgroundTint="?attr/colorPrimary"
         android:src="@drawable/ic_add"
         android:alpha="0"
@@ -87,6 +90,7 @@
         app:maxImageSize="22dp"
         app:tint="@color/white"
         app:borderWidth="0dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.NightJournal.Circle"
         android:contentDescription="New entry for today" />
 
     <!-- Mini FAB: other day (animates RIGHT from main FAB) -->
@@ -95,7 +99,7 @@
         android:layout_width="48dp"
         android:layout_height="48dp"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="30dp"
+        android:layout_marginBottom="60dp"
         android:backgroundTint="?attr/colorPrimary"
         android:src="@drawable/ic_nav_calendar"
         android:alpha="0"
@@ -107,6 +111,7 @@
         app:maxImageSize="22dp"
         app:tint="@color/white"
         app:borderWidth="0dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.NightJournal.Circle"
         android:contentDescription="New entry for another date" />
 
     <!-- Labels for the three mini FABs.
@@ -168,21 +173,22 @@
         android:visibility="gone"
         android:elevation="9dp" />
 
-    <!-- Main FAB — centered, lower (sits more on the nav-bar level), bigger & lifted -->
+    <!-- Main FAB — centered, lower (sits more on the nav-bar level) -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fab_new_entry"
-        android:layout_width="64dp"
-        android:layout_height="64dp"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
         android:layout_gravity="bottom|center_horizontal"
-        android:layout_marginBottom="22dp"
+        android:layout_marginBottom="58dp"
         android:backgroundTint="?attr/colorPrimary"
         android:src="@drawable/ic_add"
-        app:fabCustomSize="64dp"
+        app:fabCustomSize="52dp"
         app:elevation="10dp"
         app:pressedTranslationZ="14dp"
-        app:maxImageSize="28dp"
+        app:maxImageSize="22dp"
         app:tint="@color/white"
         app:borderWidth="0dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.NightJournal.Circle"
         android:contentDescription="New entry" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

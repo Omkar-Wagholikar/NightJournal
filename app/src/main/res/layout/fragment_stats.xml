@@ -180,13 +180,13 @@
                     android:paddingEnd="10dp"
                     android:paddingBottom="6dp">
 
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Su"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Mo"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Tu"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="We"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Th"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Fr"/>
-                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium" android:text="Sa"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="SU"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="MO"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="TU"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="WE"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="TH"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="FR"/>
+                    <TextView android:layout_width="0dp" android:layout_columnWeight="1" android:gravity="center" android:textSize="11sp" android:textColor="@color/text_muted" android:fontFamily="sans-serif-medium" android:letterSpacing="0.10" android:text="SA"/>
                 </GridLayout>
 
                 <!-- Calendar grid -->

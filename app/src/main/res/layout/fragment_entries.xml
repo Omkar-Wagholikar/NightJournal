@@ -6,20 +6,32 @@
     android:orientation="vertical"
     android:background="?attr/bgPrimary">
 
-    <!-- Header: month nav (chevrons hug the month label, centered as a group) -->
+    <!-- Header: title + month nav -->
     <LinearLayout
         android:id="@+id/layout_entries_month_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:gravity="center"
+        android:gravity="center_vertical"
         android:paddingTop="16dp"
-        android:paddingBottom="12dp">
+        android:paddingBottom="12dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="18dp"
+            android:text="@string/nav_entries"
+            android:textSize="22sp"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif-medium" />
 
         <ImageButton
             android:id="@+id/btn_entries_prev_month"
-            android:layout_width="32dp"
-            android:layout_height="32dp"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
             android:background="@color/transparent"
             android:src="@drawable/ic_chevron_left"
             android:contentDescription="Previous month" />
@@ -28,17 +40,17 @@
             android:id="@+id/tv_entries_month_year"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:paddingStart="14dp"
-            android:paddingEnd="14dp"
-            android:textSize="18sp"
-            android:textColor="@color/text_primary"
-            android:fontFamily="sans-serif-medium"
-            android:letterSpacing="0.08" />
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:fontFamily="sans-serif-medium" />
 
         <ImageButton
             android:id="@+id/btn_entries_next_month"
-            android:layout_width="32dp"
-            android:layout_height="32dp"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="8dp"
             android:background="@color/transparent"
             android:src="@drawable/ic_chevron_right"
             android:contentDescription="Next month" />
@@ -48,19 +60,22 @@
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="14dp"
-        android:layout_marginEnd="14dp"
-        android:layout_marginBottom="10dp"
-        style="@style/NightJournal.Card"
-        app:cardBackgroundColor="?attr/bgInput">
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="?attr/bgInput"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/border_card"
+        app:strokeWidth="1dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:gravity="center_vertical"
-            android:paddingStart="10dp"
-            android:paddingEnd="4dp">
+            android:paddingStart="14dp"
+            android:paddingEnd="6dp">
 
             <ImageView
                 android:layout_width="20dp"
@@ -74,7 +89,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:padding="10dp"
+                android:padding="12dp"
                 android:hint="Search entries…"
                 style="@style/NightJournal.EditText"
                 android:background="@color/transparent"
@@ -85,8 +100,8 @@
 
             <ImageButton
                 android:id="@+id/btn_clear_search"
-                android:layout_width="32dp"
-                android:layout_height="32dp"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
                 android:src="@drawable/ic_close"
                 android:background="@android:color/transparent"
                 android:contentDescription="Clear search"

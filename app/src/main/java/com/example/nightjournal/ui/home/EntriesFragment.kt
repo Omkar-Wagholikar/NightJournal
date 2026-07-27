@@ -11,6 +11,9 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.example.nightjournal.R
@@ -48,6 +51,13 @@ class EntriesFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        val headerPaddingTop = binding.layoutEntriesMonthNav.paddingTop
+        ViewCompat.setOnApplyWindowInsetsListener(binding.layoutEntriesMonthNav) { v, insets ->
+            val statusBarTop = insets.getInsets(WindowInsetsCompat.Type.statusBars()).top
+            v.updatePadding(top = headerPaddingTop + statusBarTop)
+            insets
+        }
 
         adapter = EntryAdapter { entry -> showEntryPreview(entry) }
         layoutManager = LinearLayoutManager(requireContext())

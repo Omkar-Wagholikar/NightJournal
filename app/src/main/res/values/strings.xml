@@ -45,8 +45,13 @@
     <string name="model_download_message">Transcription uses the Gemma 4 E2B model (~2.5 GB). Download once and run offline. Proceed?</string>
     <string name="download">Download</string>
     <string name="voice_transcription_label">VOICE TRANSCRIPTION</string>
-    <string name="no_entry_today">Nothing written today.</string>
-    <string name="begin_writing">BEGIN WRITING</string>
+    <string name="no_entry_today">How was your day?</string>
+    <string name="begin_writing">Begin writing</string>
+    <string name="night_mode_title">Dark mode</string>
+    <string name="night_mode_light">Light</string>
+    <string name="night_mode_dark">Dark</string>
+    <string name="night_mode_system">System</string>
+    <string name="on_device_note">Audio never leaves your phone · AI runs on-device</string>
     <string name="auto_detect_mood">AUTO-DETECT</string>
     <string name="detecting_mood">DETECTING…</string>
     <string name="feeling_label">FEELING</string>

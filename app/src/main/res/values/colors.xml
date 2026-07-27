@@ -57,4 +57,18 @@
     <color name="tag_sleep_text">#9333EA</color>
     <color name="tag_exercise_bg">#E8F7EE</color>
     <color name="tag_exercise_text">#059669</color>
+    <!-- Theme variant accents — day -->
+    <color name="hero_tint">#E9F3ED</color>
+    <color name="theme_blue_primary">#1D4ED8</color>
+    <color name="theme_blue_variant">#1E40AF</color>
+    <color name="theme_blue_secondary">#2563EB</color>
+    <color name="theme_green_primary">#059669</color>
+    <color name="theme_green_variant">#047857</color>
+    <color name="theme_green_secondary">#10B981</color>
+    <color name="theme_rose_primary">#BE185D</color>
+    <color name="theme_rose_variant">#9D174D</color>
+    <color name="theme_rose_secondary">#DB2777</color>
+    <color name="theme_amber_primary">#B45309</color>
+    <color name="theme_amber_variant">#92400E</color>
+    <color name="theme_amber_secondary">#D97706</color>
 </resources>

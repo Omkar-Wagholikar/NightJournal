@@ -14,7 +14,19 @@
       "WebFetch(domain:forum.fossunited.org)",
       "Read(//home/omkarwhagholikar/Downloads/playground/**)",
       "Read(//home/omkarwhagholikar/Downloads/**)",
-      "Bash(python3 *)"
+      "Bash(python3 *)",
+      "Read(//snap/android-studio/**)",
+      "Read(//snap/android-studio/236/jbr/**)",
+      "Read(//usr/lib/jvm/**)",
+      "Bash(/snap/android-studio/236/jbr/bin/java -version)",
+      "Bash(git status *)",
+      "Bash(cp -v '/home/omkarwhagholikar/Downloads/Android UI enhancement with Material Design 3 \\(1\\)/nightjournal-ui-update/java/com/example/nightjournal/MainActivity.kt' /home/omkarwhagholikar/Downloads/playground/archive-NightJournal/app/src/main/java/com/example/nightjournal/MainActivity.kt)",
+      "Bash(cp -v '/home/omkarwhagholikar/Downloads/Android UI enhancement with Material Design 3 \\(1\\)/nightjournal-ui-update/java/com/example/nightjournal/ui/profile/ProfileFragment.kt' /home/omkarwhagholikar/Downloads/playground/archive-NightJournal/app/src/main/java/com/example/nightjournal/ui/profile/ProfileFragment.kt)",
+      "Bash(cp -v '/home/omkarwhagholikar/Downloads/Android UI enhancement with Material Design 3 \\(1\\)/nightjournal-ui-update/java/com/example/nightjournal/utils/ThemeManager.kt' /home/omkarwhagholikar/Downloads/playground/archive-NightJournal/app/src/main/java/com/example/nightjournal/utils/ThemeManager.kt)",
+      "Bash(./gradlew assembleDebug --console=plain)",
+      "Bash(chmod +x ./gradlew)",
+      "Bash(bash gradlew assembleDebug --console=plain)",
+      "Bash(chmod +x gradlew)"
     ]
   }
 }

@@ -12,6 +12,7 @@ import android.os.Bundle
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
+import android.view.ViewGroup
 import android.widget.EditText
 import android.widget.GridLayout
 import android.widget.LinearLayout
@@ -21,6 +22,10 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updateLayoutParams
+import androidx.core.view.updatePadding
 import com.google.android.material.chip.Chip
 import com.example.nightjournal.R
 import com.example.nightjournal.databinding.ActivityNewEntryBinding
@@ -65,6 +70,22 @@ class NewEntryActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityNewEntryBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        val topBarPaddingTop = binding.llNewEntryTopBar.paddingTop
+        ViewCompat.setOnApplyWindowInsetsListener(binding.llNewEntryTopBar) { v, insets ->
+            val statusBarTop = insets.getInsets(WindowInsetsCompat.Type.statusBars()).top
+            v.updatePadding(top = topBarPaddingTop + statusBarTop)
+            insets
+        }
+
+        val saveButtonMarginBottom = (binding.btnSaveEntry.layoutParams as ViewGroup.MarginLayoutParams).bottomMargin
+        ViewCompat.setOnApplyWindowInsetsListener(binding.btnSaveEntry) { v, insets ->
+            val navBarBottom = insets.getInsets(WindowInsetsCompat.Type.navigationBars()).bottom
+            v.updateLayoutParams<ViewGroup.MarginLayoutParams> {
+                bottomMargin = saveButtonMarginBottom + navBarBottom
+            }
+            insets
+        }
 
         if (entryId != -1L) {
             viewModel.loadEntry(entryId)

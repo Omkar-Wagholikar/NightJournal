@@ -2,12 +2,20 @@ package com.example.nightjournal.utils
 
 import android.app.Activity
 import android.content.Context
+import androidx.appcompat.app.AppCompatDelegate
 import com.example.nightjournal.R
 
 object ThemeManager {
 
     private const val PREFS = "nj_prefs"
     private const val KEY_THEME = "app_theme"
+    private const val KEY_NIGHT = "night_mode"
+
+    enum class NightMode(val delegateMode: Int, val displayName: String) {
+        SYSTEM(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM, "System"),
+        LIGHT (AppCompatDelegate.MODE_NIGHT_NO,            "Light"),
+        DARK  (AppCompatDelegate.MODE_NIGHT_YES,           "Dark")
+    }
 
     enum class AppTheme(val themeResId: Int, val displayName: String, val swatchColor: Int) {
         PURPLE(R.style.Theme_NightJournal_Purple, "Classic",  0xFF08B74F.toInt()),
@@ -30,5 +38,22 @@ object ThemeManager {
 
     fun apply(activity: Activity) {
         activity.setTheme(getTheme(activity).themeResId)
+    }
+
+    fun getNightMode(context: Context): NightMode {
+        val name = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .getString(KEY_NIGHT, NightMode.SYSTEM.name) ?: return NightMode.SYSTEM
+        return runCatching { NightMode.valueOf(name) }.getOrDefault(NightMode.SYSTEM)
+    }
+
+    fun setNightMode(context: Context, mode: NightMode) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .edit().putString(KEY_NIGHT, mode.name).apply()
+        AppCompatDelegate.setDefaultNightMode(mode.delegateMode)
+    }
+
+    /** Re-applies the persisted night mode — call once on app start. */
+    fun applyNightMode(context: Context) {
+        AppCompatDelegate.setDefaultNightMode(getNightMode(context).delegateMode)
     }
 }

@@ -9,6 +9,9 @@ import android.view.ViewGroup
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import com.example.nightjournal.R
@@ -49,6 +52,13 @@ class WeeklyRecapFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        val rootPaddingTop = binding.llRecapRoot.paddingTop
+        ViewCompat.setOnApplyWindowInsetsListener(binding.llRecapRoot) { v, insets ->
+            val statusBarTop = insets.getInsets(WindowInsetsCompat.Type.statusBars()).top
+            v.updatePadding(top = rootPaddingTop + statusBarTop)
+            insets
+        }
 
         binding.btnRegenerate.setOnClickListener { viewModel.generateRecap() }
         binding.btnCalPrevMonth.setOnClickListener { viewModel.prevMonth() }

@@ -120,6 +120,7 @@ class ProfileFragment : Fragment() {
         }
 
         setupThemeSwatches()
+        setupNightModeToggle()
         setupActivityButtons()
         setupModelCard()
         setupPromptRows()
@@ -204,6 +205,9 @@ class ProfileFragment : Fragment() {
     private fun setupModelCard() {
         refreshModelCard()
         binding.btnChangeModel.setOnClickListener { showModelPicker() }
+        binding.btnDownloadModel.setOnClickListener {
+            showNotDownloadedDialog(AiPreferences.getSelectedModel(requireContext()))
+        }
         refreshHfTokenStatus()
         binding.llHfTokenRow.setOnClickListener { showHfTokenDialog() }
     }
@@ -267,10 +271,10 @@ class ProfileFragment : Fragment() {
         binding.tvModelSize.text     = model.sizeLabel
         binding.tvModelRam.text      = model.ramLabel
 
-        binding.tvModelStatus.text = if (ready) "READY" else "NOT DOWNLOADED"
-        binding.tvModelStatus.setTextColor(
-            ContextCompat.getColor(ctx, if (ready) R.color.mood_good else R.color.text_muted)
-        )
+        binding.tvModelStatus.visibility = if (ready) View.VISIBLE else View.GONE
+        binding.tvModelStatus.text = "READY"
+        binding.tvModelStatus.setTextColor(ContextCompat.getColor(ctx, R.color.mood_good))
+        binding.btnDownloadModel.visibility = if (ready) View.GONE else View.VISIBLE
     }
 
     private fun showModelPicker() {
@@ -315,57 +319,40 @@ class ProfileFragment : Fragment() {
     private fun showNotDownloadedDialog(model: AiPreferences.ModelDef) {
         val ctx = requireContext()
         val hfToken = AiPreferences.getHfToken(ctx)
-        val canDownloadAnon  = model.downloadUrl != null
-        val canDownloadToken = model.hfTokenUrl != null && hfToken != null
-        val canDownload = canDownloadAnon || canDownloadToken
+        val isGemma4E2B = model.filename == AiPreferences.DEFAULT_MODEL_FILENAME
 
-        // When a token is available, always use the authenticated path.
-        val effectiveToken = if (canDownloadToken) hfToken else null
-
-        val builder = AlertDialog.Builder(ctx)
+        AlertDialog.Builder(ctx)
             .setTitle("${model.displayName} not downloaded")
-            .setNegativeButton("Cancel", null)
-
-        if (canDownload) {
-            val downloadLabel = if (canDownloadToken)
-                "Download with HF token (${model.sizeLabel})"
-            else
-                "Download (${model.sizeLabel})"
-            val msgExtra = if (canDownloadToken) "\nUsing stored HuggingFace token." else ""
-            builder.setMessage(
+            .setMessage(
                 "Choose how to get '${model.filename}':\n\n" +
-                "• Download automatically (${model.sizeLabel}) — requires Wi-Fi$msgExtra\n" +
+                "• Download automatically (${model.sizeLabel}) — requires Wi-Fi\n" +
                 "• Browse for an existing .litertlm file on your device"
             )
-            builder.setPositiveButton(downloadLabel) { _, _ ->
-                startModelDownload(model, effectiveToken)
+            .setPositiveButton("Download (${model.sizeLabel})") { _, _ ->
+                when {
+                    isGemma4E2B -> startModelDownload(model, hfToken)
+                    hfToken != null -> startModelDownload(model, hfToken)
+                    else -> showTokenRequiredDialog(model)
+                }
             }
-            builder.setNeutralButton("Browse for file") { _, _ ->
+            .setNeutralButton("Browse for file") { _, _ ->
                 pendingModelImport = model
                 pickModelFileLauncher.launch(arrayOf("*/*"))
             }
-        } else if (model.hfTokenUrl != null) {
-            builder.setMessage(
-                "The file '${model.filename}' isn't downloaded.\n\n" +
-                "This model requires a HuggingFace token. Add your token in the HuggingFace Token section, then try again.\n\n" +
-                "Or browse for a .litertlm file you've already downloaded."
-            )
-            builder.setPositiveButton("Browse for file") { _, _ ->
-                pendingModelImport = model
-                pickModelFileLauncher.launch(arrayOf("*/*"))
-            }
-        } else {
-            builder.setMessage(
-                "The file '${model.filename}' isn't in the app directory.\n\n" +
-                "Browse for a .litertlm file on your device and it will be copied automatically."
-            )
-            builder.setPositiveButton("Browse for file") { _, _ ->
-                pendingModelImport = model
-                pickModelFileLauncher.launch(arrayOf("*/*"))
-            }
-        }
+            .setNegativeButton("Cancel", null)
+            .show()
+    }
 
-        builder.show()
+    private fun showTokenRequiredDialog(model: AiPreferences.ModelDef) {
+        AlertDialog.Builder(requireContext())
+            .setTitle("HuggingFace Token Required")
+            .setMessage(
+                "Downloading '${model.displayName}' requires a HuggingFace token with 'read' access.\n\n" +
+                "Please add your token in the HuggingFace Token section, then try downloading again."
+            )
+            .setPositiveButton("Add Token") { _, _ -> showHfTokenDialog() }
+            .setNegativeButton("Cancel", null)
+            .show()
     }
 
     private fun startModelDownload(model: AiPreferences.ModelDef, hfToken: String? = null) {
@@ -534,6 +521,28 @@ class ProfileFragment : Fragment() {
         binding.tvAppVersion.text = BuildConfig.VERSION_NAME
         binding.llPrivacyPolicy.setOnClickListener {
             startActivity(Intent(requireContext(), PrivacyPolicyActivity::class.java))
+        }
+    }
+
+    // ── Night mode ────────────────────────────────────────────────────────
+
+    private fun setupNightModeToggle() {
+        val checked = when (ThemeManager.getNightMode(requireContext())) {
+            ThemeManager.NightMode.LIGHT -> R.id.btn_night_light
+            ThemeManager.NightMode.DARK  -> R.id.btn_night_dark
+            else                         -> R.id.btn_night_system
+        }
+        binding.toggleNightMode.check(checked)
+        binding.toggleNightMode.addOnButtonCheckedListener { _, id, isChecked ->
+            if (!isChecked) return@addOnButtonCheckedListener
+            val mode = when (id) {
+                R.id.btn_night_light -> ThemeManager.NightMode.LIGHT
+                R.id.btn_night_dark  -> ThemeManager.NightMode.DARK
+                else                 -> ThemeManager.NightMode.SYSTEM
+            }
+            if (mode != ThemeManager.getNightMode(requireContext())) {
+                ThemeManager.setNightMode(requireContext(), mode)
+            }
         }
     }
 
